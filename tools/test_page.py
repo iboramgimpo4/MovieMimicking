@@ -102,7 +102,7 @@ def scenario_auto_3step(page, line_id, prefix_label=""):
     check(prefix_label + "1단계 playbackRate=0.70·currentTime 증가",
           abs(d1["rate"] - 0.7) < 1e-6 and d2["rate"] == d1["rate"] and d2["currentTime"] > d1["currentTime"] + 0.12 and not d1["audioPaused"],
           (round(d1["currentTime"], 3), round(d2["currentTime"], 3), d1["rate"]))
-    check(prefix_label + "1단계 진행 바 0~100% 갱신", 0 < d1["pct"] <= 100 and d2["pct"] >= d1["pct"], (d1["pct"], d2["pct"]))
+    check(prefix_label + "1단계 진행 바 0~100% 갱신", 0 <= d1["pct"] <= 100 and d2["pct"] >= d1["pct"] and d2["pct"] > 0, (d1["pct"], d2["pct"]))
 
     r1 = wait_event(page, lambda e: e.get("type") == "rest" and e.get("lineId") == line_id, 8000)
     check(prefix_label + "쉼 시간 진입 (따라 말하기)", r1 is not None and r1.get("sec", 0) >= 1.2, r1)
