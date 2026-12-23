@@ -1,0 +1,667 @@
+{
+ "version": 1,
+ "defaultScene": "inside-out-dinner",
+ "upcoming": [
+  "주토피아",
+  "쿵푸팬더",
+  "겨울왕국"
+ ],
+ "scenes": [
+  {
+   "id": "inside-out-dinner",
+   "movie": "Inside Out",
+   "movieKo": "인사이드 아웃",
+   "year": 2015,
+   "title": "저녁 식탁 장면",
+   "tagline": "자막 없이 듣는 저녁 식탁 대화 — 첫 등교 질문부터 The Foot 발동까지!",
+   "description": "라일리가 이사 온 뒤 첫날 저녁 식탁. 엄마의 첫 등교 질문에 라일리 속 감정들과 엄마 아빠 속 감정들이 모두 들썩이기 시작해요. 2분 11초 클립에 맞춘 3개 파트, 42문장.",
+   "clipLabel": "자막 없는 2분 11초 클립",
+   "youtube": {
+    "id": "s3Co3y--8gY",
+    "embed": "https://www.youtube.com/embed/s3Co3y--8gY",
+    "url": "https://www.youtube.com/watch?v=s3Co3y--8gY",
+    "title": "INSIDE OUT (2015) — DINNER SCENE (No Subtitles)",
+    "duration": "2:11"
+   },
+   "narrator": {
+    "voice": "en-US-JennyNeural",
+    "rate": "-8%",
+    "pitch": "+0Hz"
+   },
+   "characters": {
+    "mom": {
+     "name": "Mom",
+     "ko": "엄마",
+     "emoji": "👩",
+     "color": "#5b9bf8",
+     "voice": "en-US-JennyNeural",
+     "rate": "-2%",
+     "pitch": "-2Hz"
+    },
+    "dad": {
+     "name": "Dad",
+     "ko": "아빠",
+     "emoji": "👨",
+     "color": "#3b82f6",
+     "voice": "en-US-AndrewNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    },
+    "riley": {
+     "name": "Riley",
+     "ko": "라일리",
+     "emoji": "👧",
+     "color": "#fbbf24",
+     "voice": "en-US-AnaNeural",
+     "rate": "+0%",
+     "pitch": "+0Hz"
+    },
+    "disgust": {
+     "name": "Disgust",
+     "ko": "까칠이",
+     "emoji": "💚",
+     "color": "#34d399",
+     "voice": "en-US-AriaNeural",
+     "rate": "+8%",
+     "pitch": "+8Hz"
+    },
+    "anger": {
+     "name": "Anger",
+     "ko": "버럭",
+     "emoji": "😡",
+     "color": "#f87171",
+     "voice": "en-US-GuyNeural",
+     "rate": "+10%",
+     "pitch": "-4Hz"
+    },
+    "fear": {
+     "name": "Fear",
+     "ko": "소심이",
+     "emoji": "😨",
+     "color": "#c084fc",
+     "voice": "en-US-EricNeural",
+     "rate": "+14%",
+     "pitch": "+10Hz"
+    },
+    "momSadness": {
+     "name": "Mom's Sadness",
+     "ko": "엄마 속 슬픔",
+     "emoji": "💙",
+     "color": "#818cf8",
+     "voice": "en-US-AvaNeural",
+     "rate": "-10%",
+     "pitch": "-6Hz"
+    },
+    "momDisgust": {
+     "name": "Mom's Disgust",
+     "ko": "엄마 속 까칠이",
+     "emoji": "💚",
+     "color": "#22c55e",
+     "voice": "en-US-MichelleNeural",
+     "rate": "-2%",
+     "pitch": "+0Hz"
+    },
+    "momAnger": {
+     "name": "Mom's Anger",
+     "ko": "엄마 속 버럭",
+     "emoji": "😤",
+     "color": "#ef4444",
+     "voice": "en-US-EmmaNeural",
+     "rate": "+5%",
+     "pitch": "+2Hz"
+    },
+    "momEmotions": {
+     "name": "Mom's Emotions",
+     "ko": "엄마의 감정들",
+     "emoji": "🎭",
+     "color": "#f472b6",
+     "voice": "en-US-AvaMultilingualNeural",
+     "rate": "+4%",
+     "pitch": "+0Hz"
+    },
+    "dadAnger": {
+     "name": "Dad's Anger",
+     "ko": "아빠 속 버럭",
+     "emoji": "🔥",
+     "color": "#dc2626",
+     "voice": "en-US-ChristopherNeural",
+     "rate": "+4%",
+     "pitch": "+0Hz"
+    },
+    "dadFear": {
+     "name": "Dad's Fear",
+     "ko": "아빠 속 소심이",
+     "emoji": "😰",
+     "color": "#a78bfa",
+     "voice": "en-US-BrianNeural",
+     "rate": "+8%",
+     "pitch": "+10Hz"
+    }
+   },
+   "parts": [
+    {
+     "id": "p1",
+     "title": "Part 1. 첫 등교 질문",
+     "subtitle": "엄마의 탐색 — 라일리의 대답",
+     "lines": [
+      {
+       "id": "p1-01",
+       "speaker": "mom",
+       "hint": "밝게 물으며",
+       "en": "So! How was the first day of school?",
+       "ko": "자! 학교 첫날은 어땠어?",
+       "audio": "assets/audio/inside-out-dinner/p1-01.mp3",
+       "duration": 4.06
+      },
+      {
+       "id": "p1-02",
+       "speaker": "anger",
+       "hint": "경계하며",
+       "en": "She's probing us.",
+       "ko": "떠보는 거야, 우리를.",
+       "audio": "assets/audio/inside-out-dinner/p1-02.mp3",
+       "duration": 1.92
+      },
+      {
+       "id": "p1-03",
+       "speaker": "disgust",
+       "hint": "삐쳐서 손사래",
+       "en": "I'm done. You pretend to be Joy.",
+       "ko": "나 됐어. 네가 기쁨이인 척해.",
+       "audio": "assets/audio/inside-out-dinner/p1-03.mp3",
+       "duration": 3.58
+      },
+      {
+       "id": "p1-04",
+       "speaker": "fear",
+       "hint": "갈팡질팡",
+       "en": "What? Uh... okay... hmm.",
+       "ko": "뭐? 어… 알았어… 음.",
+       "audio": "assets/audio/inside-out-dinner/p1-04.mp3",
+       "duration": 3.7
+      },
+      {
+       "id": "p1-05",
+       "speaker": "riley",
+       "hint": "불안하게",
+       "en": "It was fine, I guess. I don't know.",
+       "ko": "그럭저럭 괜찮았어, 아마. 잘 모르겠네.",
+       "audio": "assets/audio/inside-out-dinner/p1-05.mp3",
+       "duration": 4.37
+      },
+      {
+       "id": "p1-06",
+       "speaker": "disgust",
+       "hint": "쏘아붙이며",
+       "en": "Oh, very smooth. That was just like Joy.",
+       "ko": "어, 참 매끄럽게 잘하시네. 기쁨이랑 딱 그렇잖아.",
+       "audio": "assets/audio/inside-out-dinner/p1-06.mp3",
+       "duration": 4.32
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "title": "Part 2. 아빠 호출",
+     "subtitle": "신호 보내기 — 엄마 아빠의 작전",
+     "lines": [
+      {
+       "id": "p2-01",
+       "speaker": "momAnger",
+       "hint": "확신에 차서",
+       "en": "Something's definitely going on.",
+       "ko": "분명히 뭔가 수상한 일이 벌어지고 있어.",
+       "audio": "assets/audio/inside-out-dinner/p2-01.mp3",
+       "duration": 2.16
+      },
+      {
+       "id": "p2-02",
+       "speaker": "momDisgust",
+       "hint": "걱정스레",
+       "en": "She's never acted like this before. What should we do?",
+       "ko": "저렇게 구는 건 처음이야. 어떡해야 하지?",
+       "audio": "assets/audio/inside-out-dinner/p2-02.mp3",
+       "duration": 4.68
+      },
+      {
+       "id": "p2-03",
+       "speaker": "momSadness",
+       "hint": "계획을 세우며",
+       "en": "We're going to find out what's happening. But we'll need support. Signal the husband.",
+       "ko": "무슨 일인지 알아내야 해. 하지만 지원군이 필요해. 남편에게 신호를 보내자.",
+       "audio": "assets/audio/inside-out-dinner/p2-03.mp3",
+       "duration": 5.9
+      },
+      {
+       "id": "p2-04",
+       "speaker": "dadAnger",
+       "hint": "갑자기 긴장해서",
+       "en": "Uh-oh. She's looking at us. What did she say?",
+       "ko": "이런. 우리 쪽을 보고 있는데. 뭐라고 했어?",
+       "audio": "assets/audio/inside-out-dinner/p2-04.mp3",
+       "duration": 5.16
+      },
+      {
+       "id": "p2-05",
+       "speaker": "dadFear",
+       "hint": "허둥지둥",
+       "en": "What? Oh! Sorry, sir. No one was listening.",
+       "ko": "뭐? 아! 죄송합니다, 대장님. 아무도 안 듣고 있었습니다.",
+       "audio": "assets/audio/inside-out-dinner/p2-05.mp3",
+       "duration": 3.89
+      },
+      {
+       "id": "p2-06",
+       "speaker": "dadAnger",
+       "hint": "당황해 소리치며",
+       "en": "Is it garbage night? We left the toilet seat up? What? What is it, woman, what?",
+       "ko": "오늘 쓰레기 버리는 날인가? 변기 커버 올려 놨나? 뭐야? 뭐냐니까, 여보, 뭐?",
+       "audio": "assets/audio/inside-out-dinner/p2-06.mp3",
+       "duration": 8.04
+      },
+      {
+       "id": "p2-07",
+       "speaker": "momDisgust",
+       "hint": "한심하다는 듯",
+       "en": "He's making that stupid face again.",
+       "ko": "또 그 멍청한 표정 짓고 있네.",
+       "audio": "assets/audio/inside-out-dinner/p2-07.mp3",
+       "duration": 2.9
+      },
+      {
+       "id": "p2-08",
+       "speaker": "momAnger",
+       "hint": "이미 끓어올라",
+       "en": "I could strangle him right now!",
+       "ko": "지금 당장 목을 조르고 싶어!",
+       "audio": "assets/audio/inside-out-dinner/p2-08.mp3",
+       "duration": 1.97
+      },
+      {
+       "id": "p2-09",
+       "speaker": "momSadness",
+       "hint": "차분하게",
+       "en": "Signal him again.",
+       "ko": "어디, 다시 신호 보내.",
+       "audio": "assets/audio/inside-out-dinner/p2-09.mp3",
+       "duration": 1.87
+      },
+      {
+       "id": "p2-10",
+       "speaker": "dad",
+       "hint": "아는 척 급하게",
+       "en": "Ahh, so, Riley! How was school?",
+       "ko": "아아, 그래, 라일리! 학교는 어땠어?",
+       "audio": "assets/audio/inside-out-dinner/p2-10.mp3",
+       "duration": 3.1
+      },
+      {
+       "id": "p2-11",
+       "speaker": "momEmotions",
+       "hint": "두 감정이 동시에",
+       "en": "You gotta be kidding me! / He really needs to start paying attention.",
+       "ko": "어이가 없어! / 저 사람 정말 정신 좀 차려야 해.",
+       "audio": "assets/audio/inside-out-dinner/p2-11.mp3",
+       "say": "You gotta be kidding me! He really needs to start paying attention.",
+       "duration": 3.96
+      },
+      {
+       "id": "p2-12",
+       "speaker": "momAnger",
+       "hint": "허탈하고 화가 나서",
+       "en": "For THIS we gave up that Brazilian helicopter pilot?",
+       "ko": "겨우 이런 걸 위해 그 브라질 헬기 조종사를 포기한 거야?",
+       "audio": "assets/audio/inside-out-dinner/p2-12.mp3",
+       "duration": 3.05
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "title": "Part 3. 갈등 폭발",
+     "subtitle": "The Foot 발동!",
+     "lines": [
+      {
+       "id": "p3-01",
+       "speaker": "anger",
+       "hint": "호기롭게 밀치며",
+       "en": "Move! I'll be Joy.",
+       "ko": "비켜! 내가 기쁨이 해 줄게.",
+       "audio": "assets/audio/inside-out-dinner/p3-01.mp3",
+       "duration": 3.02
+      },
+      {
+       "id": "p3-02",
+       "speaker": "riley",
+       "hint": "까칠하게",
+       "en": "School was great, all right?",
+       "ko": "학교 완전 좋았어, 됐지?",
+       "audio": "assets/audio/inside-out-dinner/p3-02.mp3",
+       "duration": 2.93
+      },
+      {
+       "id": "p3-03",
+       "speaker": "mom",
+       "hint": "조심스럽게",
+       "en": "Riley, is everything okay?",
+       "ko": "라일리, 무슨 일 있니?",
+       "audio": "assets/audio/inside-out-dinner/p3-03.mp3",
+       "duration": 2.83
+      },
+      {
+       "id": "p3-04",
+       "speaker": "dadFear",
+       "hint": "보고하듯 급히",
+       "en": "Sir, she just rolled her eyes at us.",
+       "ko": "대장님, 방금 라일리가 우리한테 눈을 흘겼습니다.",
+       "audio": "assets/audio/inside-out-dinner/p3-04.mp3",
+       "duration": 2.3
+      },
+      {
+       "id": "p3-05",
+       "speaker": "dadAnger",
+       "hint": "진지하게 명령하며",
+       "en": "All right, make a show of force. I don't want to have to put \"the Foot\" down.",
+       "ko": "좋아, 우리 힘을 보여 줘야겠어. '발'을 내리게 하고 싶진 않으니까.",
+       "audio": "assets/audio/inside-out-dinner/p3-05.mp3",
+       "duration": 6.02
+      },
+      {
+       "id": "p3-06",
+       "speaker": "dadFear",
+       "hint": "겁먹어서",
+       "en": "No. Not the Foot!",
+       "ko": "안 돼요. '발'은 안 됩니다!",
+       "audio": "assets/audio/inside-out-dinner/p3-06.mp3",
+       "duration": 1.8
+      },
+      {
+       "id": "p3-07",
+       "speaker": "dad",
+       "hint": "단호하게 경고",
+       "en": "Riley, I do NOT like this new attitude.",
+       "ko": "라일리, 나는 이런 새로운 태도가 마음에 안 들어.",
+       "audio": "assets/audio/inside-out-dinner/p3-07.mp3",
+       "duration": 2.76
+      },
+      {
+       "id": "p3-08",
+       "speaker": "anger",
+       "hint": "싸우려 들며",
+       "en": "Oh, I'll show you attitude, old man.",
+       "ko": "아, 태도가 어떤 건지 보여 드리죠, 영감님.",
+       "audio": "assets/audio/inside-out-dinner/p3-08.mp3",
+       "duration": 2.95
+      },
+      {
+       "id": "p3-09",
+       "speaker": "fear",
+       "hint": "패닉",
+       "en": "No, no, no! Stay happy!",
+       "ko": "안 돼, 안 돼, 안 돼! 행복해야 해!",
+       "audio": "assets/audio/inside-out-dinner/p3-09.mp3",
+       "duration": 4.03
+      },
+      {
+       "id": "p3-10",
+       "speaker": "riley",
+       "hint": "버럭 소리쳐",
+       "en": "What is your problem? Just leave me alone!",
+       "ko": "왜 그러세요? 그냥 내버려 두세요!",
+       "audio": "assets/audio/inside-out-dinner/p3-10.mp3",
+       "duration": 4.37
+      },
+      {
+       "id": "p3-11",
+       "speaker": "dadFear",
+       "hint": "다급히 보고",
+       "en": "Sir! Reporting high levels of sass!",
+       "ko": "대장님! 건방짐 수치가 한도를 넘었습니다!",
+       "audio": "assets/audio/inside-out-dinner/p3-11.mp3",
+       "duration": 2.71
+      },
+      {
+       "id": "p3-12",
+       "speaker": "dadAnger",
+       "hint": "냉정하게 선언",
+       "en": "Take it to DEFCON 2.",
+       "ko": "데프콘 2단계로 격상한다.",
+       "audio": "assets/audio/inside-out-dinner/p3-12.mp3",
+       "duration": 2.33
+      },
+      {
+       "id": "p3-13",
+       "speaker": "dadFear",
+       "hint": "메아리처럼 되뇌어",
+       "en": "DEFCON 2.",
+       "ko": "데프콘 2단계.",
+       "audio": "assets/audio/inside-out-dinner/p3-13.mp3",
+       "duration": 1.87
+      },
+      {
+       "id": "p3-14",
+       "speaker": "dad",
+       "hint": "한숨 섞어 훈계",
+       "en": "Listen, young lady, I don't know where this disrespectful attitude came from...",
+       "ko": "잘 들어, 아가씨. 이 무례한 태도가 어디서 나온 건지 모르겠지만…",
+       "audio": "assets/audio/inside-out-dinner/p3-14.mp3",
+       "duration": 5.3
+      },
+      {
+       "id": "p3-15",
+       "speaker": "anger",
+       "hint": "장갑이라도 낄 듯",
+       "en": "You want a piece of this, pops? Come and get it!",
+       "ko": "한 판 뜨고 싶어요, 아저씨? 덤벼 보시죠!",
+       "audio": "assets/audio/inside-out-dinner/p3-15.mp3",
+       "duration": 4.13
+      },
+      {
+       "id": "p3-16",
+       "speaker": "riley",
+       "hint": "말문이 막혀",
+       "en": "Yeah, well... well...",
+       "ko": "그래, 어… 어…",
+       "audio": "assets/audio/inside-out-dinner/p3-16.mp3",
+       "duration": 2.52
+      },
+      {
+       "id": "p3-17",
+       "speaker": "dadAnger",
+       "hint": "결전을 앞두고",
+       "en": "Here it comes. Prepare the Foot!",
+       "ko": "온다. '발'을 준비해!",
+       "audio": "assets/audio/inside-out-dinner/p3-17.mp3",
+       "duration": 3.6
+      },
+      {
+       "id": "p3-18",
+       "speaker": "dadFear",
+       "hint": "기계적으로 보고",
+       "en": "Keys to safety position. Ready to launch on your command, sir!",
+       "ko": "키를 안전 위치로! 명령만 내리시면 발사 준비 완료입니다, 대장님!",
+       "audio": "assets/audio/inside-out-dinner/p3-18.mp3",
+       "duration": 3.53
+      },
+      {
+       "id": "p3-19",
+       "speaker": "riley",
+       "hint": "폭발 직전",
+       "en": "Just shut up!",
+       "ko": "그냥 닥쳐요!",
+       "audio": "assets/audio/inside-out-dinner/p3-19.mp3",
+       "duration": 1.94
+      },
+      {
+       "id": "p3-20",
+       "speaker": "dadAnger",
+       "hint": "우렁차게",
+       "en": "Fire!",
+       "ko": "발사!",
+       "audio": "assets/audio/inside-out-dinner/p3-20.mp3",
+       "duration": 1.87
+      },
+      {
+       "id": "p3-21",
+       "speaker": "dad",
+       "hint": "버럭 호통",
+       "en": "That's it! Go to your room! Now!",
+       "ko": "이제 끝이다! 당장 방으로 들어가!",
+       "audio": "assets/audio/inside-out-dinner/p3-21.mp3",
+       "duration": 2.71
+      },
+      {
+       "id": "p3-22",
+       "speaker": "dadFear",
+       "hint": "공포에 질려",
+       "en": "The Foot is down! The Foot is down!",
+       "ko": "'발'이 내려왔습니다! '발'이 내려왔어요!",
+       "audio": "assets/audio/inside-out-dinner/p3-22.mp3",
+       "duration": 2.3
+      },
+      {
+       "id": "p3-23",
+       "speaker": "dadAnger",
+       "hint": "뿌듯하게 자축",
+       "en": "Good job, gentlemen. That could have been a disaster.",
+       "ko": "잘했네, 신사들. 큰일 날 뻔했어.",
+       "audio": "assets/audio/inside-out-dinner/p3-23.mp3",
+       "duration": 4.66
+      },
+      {
+       "id": "p3-24",
+       "speaker": "momSadness",
+       "hint": "기운 없이",
+       "en": "Well, that was a disaster.",
+       "ko": "음… 그건 대참사였네.",
+       "audio": "assets/audio/inside-out-dinner/p3-24.mp3",
+       "duration": 2.64
+      }
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "id": "e01",
+     "phrase": "How was the first day of school?",
+     "ko": "학교 첫날은 어땠어?",
+     "note": "첫날 소감을 물을 때 쓰는 표현. first day of school = 개학 첫날, 학교 첫날.",
+     "lineId": "p1-01",
+     "say": "How was the first day of school?",
+     "audio": "assets/audio/inside-out-dinner/exp-e01.mp3",
+     "duration": 2.76
+    },
+    {
+     "id": "e02",
+     "phrase": "probe",
+     "ko": "떠보다, 캐묻다",
+     "note": "상대의 속마음을 살짝 캐보는 것. She's probing us. = 우리를 떠보는 거야.",
+     "lineId": "p1-02",
+     "say": "probe",
+     "audio": "assets/audio/inside-out-dinner/exp-e02.mp3",
+     "duration": 1.87
+    },
+    {
+     "id": "e03",
+     "phrase": "I'm done.",
+     "ko": "나 됐어. / 더는 못 하겠어.",
+     "note": "내 차례는 끝, 이제 포기 같은 뜻. 상황에 따라 '나 됐어', '지쳤어'로 들려요.",
+     "lineId": "p1-03",
+     "say": "I'm done.",
+     "audio": "assets/audio/inside-out-dinner/exp-e03.mp3",
+     "duration": 1.87
+    },
+    {
+     "id": "e04",
+     "phrase": "Something's going on.",
+     "ko": "뭔가 일이 벌어지고 있어.",
+     "note": "going on = 일이 벌어지다, 진행 중이다. definitely를 넣으면 '분명히'가 돼요.",
+     "lineId": "p2-01",
+     "say": "Something's definitely going on.",
+     "audio": "assets/audio/inside-out-dinner/exp-e04.mp3",
+     "duration": 2.93
+    },
+    {
+     "id": "e05",
+     "phrase": "pay attention",
+     "ko": "집중하다, 귀 기울이다",
+     "note": "start paying attention = 정신 좀 차리다, 주의를 기울이기 시작하다.",
+     "lineId": "p2-11",
+     "say": "pay attention",
+     "audio": "assets/audio/inside-out-dinner/exp-e05.mp3",
+     "duration": 2.06
+    },
+    {
+     "id": "e06",
+     "phrase": "roll one's eyes",
+     "ko": "눈을 흘기다",
+     "note": "속으로 '어이없어' 하며 눈을 굴리는 동작. rolled her eyes = 눈을 흘렸다.",
+     "lineId": "p3-04",
+     "say": "roll one's eyes",
+     "audio": "assets/audio/inside-out-dinner/exp-e06.mp3",
+     "duration": 2.28
+    },
+    {
+     "id": "e07",
+     "phrase": "make a show of force",
+     "ko": "힘을 과시하다",
+     "note": "show = 보여 주기, force = 힘. '우리 힘 좀 보여 주자'는 뜻.",
+     "lineId": "p3-05",
+     "say": "make a show of force",
+     "audio": "assets/audio/inside-out-dinner/exp-e07.mp3",
+     "duration": 2.45
+    },
+    {
+     "id": "e08",
+     "phrase": "put one's foot down",
+     "ko": "단호하게 제동을 걸다",
+     "note": "원래 '발을 내리다'로 강하게 못 하게 하는 뜻. 영화에선 아빠의 'The Foot'(발) 장난으로도 반복돼요.",
+     "lineId": "p3-05",
+     "say": "put one's foot down",
+     "audio": "assets/audio/inside-out-dinner/exp-e08.mp3",
+     "duration": 2.33
+    },
+    {
+     "id": "e09",
+     "phrase": "leave me alone",
+     "ko": "나 좀 내버려 둬",
+     "note": "간섭하지 말고 혼자 있게 해 달라는 말.",
+     "lineId": "p3-10",
+     "say": "leave me alone",
+     "audio": "assets/audio/inside-out-dinner/exp-e09.mp3",
+     "duration": 2.04
+    },
+    {
+     "id": "e10",
+     "phrase": "What is your problem?",
+     "ko": "왜 그래? / 무슨 문제야?",
+     "note": "상대의 짜증 나는 행동에 '대체 왜 그러는 거야?'라고 되받을 때.",
+     "lineId": "p3-10",
+     "say": "What is your problem?",
+     "audio": "assets/audio/inside-out-dinner/exp-e10.mp3",
+     "duration": 2.14
+    },
+    {
+     "id": "e11",
+     "phrase": "Take it to DEFCON 2.",
+     "ko": "데프콘 2단계로 격상한다.",
+     "note": "DEFCON은 미국 군대의 경계 태세 단계(5→1로 갈수록 위험). 거의 최고 위험 직전으로 올린다는 장난.",
+     "lineId": "p3-12",
+     "say": "Take it to DEFCON 2.",
+     "audio": "assets/audio/inside-out-dinner/exp-e11.mp3",
+     "duration": 2.52
+    },
+    {
+     "id": "e12",
+     "phrase": "You want a piece of this?",
+     "ko": "한 판 뜨겠다는 거야? / 덤빌래?",
+     "note": "싸움을 걸 때 쓰는 표현. Come and get it! = 어디 덤벼 봐!",
+     "lineId": "p3-15",
+     "say": "You want a piece of this?",
+     "audio": "assets/audio/inside-out-dinner/exp-e12.mp3",
+     "duration": 2.4
+    }
+   ]
+  }
+ ]
+}

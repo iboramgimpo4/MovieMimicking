@@ -1,0 +1,6 @@
+# 검증용 스크린샷은 저장소에 넣지 않는다 (작업 폴더 screenshots/ 에만 보관)
+screenshots/
+*.part
+__pycache__/
+*.pyc
+.DS_Store

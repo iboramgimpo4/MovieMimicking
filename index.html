@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12102a">
+<title>Movie Mimicking · 영화 속 대사를 따라 말하는 영어</title>
+<meta name="description" content="영화 한 장면을 0.70× → 0.85× → 1.00× 세 번 듣고 따라 말하는 학생용 영화 쉐도잉 연습 Movie Mimicking">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="filmstrip" aria-hidden="true"></div>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand-row">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">🎬</span>
+        <div>
+          <p class="eyebrow">영화 속 대사를 듣고 · 따라 말하는 영어</p>
+          <h1>Movie <span class="accent">Mimicking</span></h1>
+        </div>
+      </div>
+      <div class="picker">
+        <label for="sceneSelect">🎞️ 작품 · 장면 선택</label>
+        <select id="sceneSelect" aria-label="작품과 장면 선택"></select>
+        <p class="picker-note" id="upcomingNote"></p>
+      </div>
+    </div>
+    <p class="lead">한 문장을 <strong>0.70×</strong> → <strong>0.85×</strong> → <strong>1.00×</strong> 세 번 듣고, 사이사이에 소리 내어 따라 말해요. 자막 없이 귀와 입으로 익히는 영화 쉐도잉!</p>
+    <ol class="howto" aria-label="3단계 따라 말하기 순서">
+      <li><span class="n">1</span><b>0.70× 천천히 듣기</b></li>
+      <li><span class="n">🗣️</span><b>따라 말하기</b></li>
+      <li><span class="n">2</span><b>0.85× 듣기</b></li>
+      <li><span class="n">🗣️</span><b>따라 말하기</b></li>
+      <li><span class="n">3</span><b>1.00× 듣기</b></li>
+    </ol>
+  </div>
+</header>
+
+<div class="controlbar" id="controlbar">
+  <div class="controlbar-inner">
+    <div class="ctl ctl-mode">
+      <span class="ctl-label">연습 모드</span>
+      <div class="seg" id="modeSeg" role="group" aria-label="연습 모드">
+        <button type="button" data-mode="auto" class="on" aria-pressed="true">🔁 3단계 자동</button>
+        <button type="button" data-mode="0.7" aria-pressed="false">0.70×만</button>
+        <button type="button" data-mode="0.85" aria-pressed="false">0.85×만</button>
+        <button type="button" data-mode="1.0" aria-pressed="false">1.00×만</button>
+      </div>
+    </div>
+    <div class="ctl ctl-toggles">
+      <button type="button" id="restToggle" class="toggle on" aria-pressed="true">🗣️ 따라 말하기 쉼 <b>ON</b></button>
+      <button type="button" id="koToggle" class="toggle on" aria-pressed="true">👁 해석 <b>보기</b></button>
+    </div>
+    <div class="ctl ctl-play">
+      <button type="button" id="playAllBtn" class="btn primary">▶ 전체 연속 연습</button>
+      <button type="button" id="pauseBtn" class="btn" hidden>⏸ 일시정지</button>
+      <button type="button" id="stopBtn" class="btn danger" hidden>⏹ 멈추기</button>
+    </div>
+  </div>
+  <div class="nowbar" id="nowBar" hidden>
+    <div class="now-row">
+      <span class="now-label" id="nowLabel"></span>
+      <span class="now-status" id="nowStatus"></span>
+      <span class="now-pct" id="nowPct"></span>
+    </div>
+    <div class="now-track"><i id="nowFill"></i></div>
+  </div>
+</div>
+
+<main>
+  <section class="scene-head" id="sceneHead" aria-labelledby="sceneTitle">
+    <div class="scene-title-row">
+      <div>
+        <p class="scene-eyebrow" id="sceneEyebrow"></p>
+        <h2 id="sceneTitle"></h2>
+        <p class="scene-tagline" id="sceneTagline"></p>
+      </div>
+      <div class="scene-chips" id="sceneChips"></div>
+    </div>
+    <p class="scene-desc" id="sceneDesc"></p>
+  </section>
+
+  <section class="video-card" aria-labelledby="videoTitle">
+    <div class="video-head">
+      <h3 id="videoTitle">🎥 영상으로 먼저 보기</h3>
+      <span class="video-dur" id="videoDur"></span>
+    </div>
+    <div class="video-frame">
+      <iframe id="ytFrame" src="https://www.youtube.com/embed/s3Co3y--8gY" title="Inside Out — Dinner Scene" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="video-foot">
+      <p>영상을 한 번 본 뒤, 아래 문장을 눌러 <b>0.70× → 0.85× → 1.00×</b>로 따라 말해 보세요.</p>
+      <a class="btn ghost" id="ytLink" href="https://www.youtube.com/watch?v=s3Co3y--8gY" target="_blank" rel="noopener">▶ YouTube에서 원본 보기</a>
+    </div>
+  </section>
+
+  <section class="script" aria-labelledby="scriptTitle">
+    <div class="script-head">
+      <h2 id="scriptTitle">📜 대본으로 따라 말하기</h2>
+      <p>영어 문장을 누르면 지금 고른 모드대로 재생돼요. 쉼 시간이 나오면 화면의 <b>따라 말하세요!</b> 표시를 보고 크게 따라 말해 보세요.</p>
+    </div>
+    <div class="part-tabs" id="partTabs" role="tablist" aria-label="파트 선택"></div>
+    <div id="partPanels"></div>
+  </section>
+
+  <section class="expr-sec" aria-labelledby="exprTitle">
+    <div class="expr-head">
+      <h2 id="exprTitle">💡 핵심 표현</h2>
+      <p>이 장면에 나온 알짜 표현을 눌러서 들어 보세요. <span class="expr-hint">🔊 표현 듣기 · 🐢 0.7× 천천히 · 📖 예문 듣기</span></p>
+    </div>
+    <div class="expr-grid" id="exprGrid"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Movie Mimicking · 영화 한 장면으로 듣기와 말하기를 함께 연습해요 · <span id="footStat"></span></p>
+  <p class="foot-note">처음에는 0.70×로 천천히, 익숙해지면 1.00×로 영화 속 속도에 도전해 보세요!</p>
+</footer>
+<div class="filmstrip" aria-hidden="true"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
